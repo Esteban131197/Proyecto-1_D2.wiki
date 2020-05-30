@@ -7,3 +7,7 @@ https://stackoverflow.com/questions/47695629/creating-dll-subproject-in-visual-s
 **Sobrecarga de operadores**
 
 https://www.youtube.com/watch?v=44buxUsu9j4
+
+**Overloading operators on pointers**
+
+https://stackoverflow.com/questions/4055106/using-overloaded-operators-on-pointers
