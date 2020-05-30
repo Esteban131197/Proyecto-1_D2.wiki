@@ -11,3 +11,8 @@ https://www.youtube.com/watch?v=44buxUsu9j4
 **Overloading operators on pointers**
 
 https://stackoverflow.com/questions/4055106/using-overloaded-operators-on-pointers
+
+
+**Crear libreria en C++**
+
+https://www.youtube.com/watch?v=W85OPxTvaBs
