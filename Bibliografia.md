@@ -20,3 +20,7 @@ https://www.youtube.com/watch?v=W85OPxTvaBs
 **Headers Files**
 
 https://docs.microsoft.com/en-us/cpp/cpp/header-files-cpp?view=vs-2019
+
+**LinkedList and Pointers**
+
+https://stackoverflow.com/questions/2079296/c-templates-linkedlist
