@@ -1,8 +1,10 @@
-# Garbage Collecor:
+**Extension de VSCode**
+***
 
-Por medio de este....
+Microsoft ofrece un API oficial, la cual facilita el desarrollo de algoritmos necesarios para la creacion y ejecución de esta, la cual es utilizada en este proyecto....
 
+**MD5**
+***
 
-# Extension de VSCode:
+Message-Digest Algorithm 5, es un algoritmo de reduccion criptografico diseñado en 1991. Este algoritmo acepta una cadena de texto como entrada y devuelve un numero de 128 bits representado en 32 digitos hexadecimal. Para lograr encriptar el texto en cuestion hace uso del metodo hash para hacer la transformacion. Con este algoritmo se plantea la imposibilidad de encontrar dos cadenas de texto distintas que generen el mismo resultado. Es ampliamente utilizado para temas de seguridad, como lo es en el caso del proyecto, se usa para encriptar la contraseña del servidor y la palabra proporcionada por el cliente, asi compararlos entre ellos, determinar si son el mismo conjunto de datos y proceder a determinar si se pueden acceder a las funciones del servidor.
 
-Microsoft ofrece un API oficial, la cual facilita el desarrollo de algoritmos necesarios para la creacion y ejecucion de esta, la cual es utilizada en este proyecto....
